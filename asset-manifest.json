@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/TravelwithEnglish/static/css/main.3088f09c.css",
+    "main.js": "/TravelwithEnglish/static/js/main.89dbfa74.js",
+    "static/js/453.20cc49b3.chunk.js": "/TravelwithEnglish/static/js/453.20cc49b3.chunk.js",
+    "index.html": "/TravelwithEnglish/index.html",
+    "main.3088f09c.css.map": "/TravelwithEnglish/static/css/main.3088f09c.css.map",
+    "main.89dbfa74.js.map": "/TravelwithEnglish/static/js/main.89dbfa74.js.map",
+    "453.20cc49b3.chunk.js.map": "/TravelwithEnglish/static/js/453.20cc49b3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3088f09c.css",
+    "static/js/main.89dbfa74.js"
+  ]
+}
